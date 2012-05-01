@@ -1,1 +1,1 @@
-Welcome to the rekapi wiki!
+Welcome to the Rekapi wiki!  Please see the [roadmap](https://github.com/jeremyckahn/rekapi/wiki/1.0-Roadmap).
